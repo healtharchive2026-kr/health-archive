@@ -61,7 +61,7 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="preload" as="image" href="assets/editorial-ingredient-still-life.jpg" fetchpriority="high">
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.css">
-<link rel="stylesheet" href="style.css?v=20261119-a11y2">
+<link rel="stylesheet" href="style.css?v=20261130-nodaily">
 <link rel="stylesheet" href="simon.css?v=20260730-adminlock1">
 <link rel="stylesheet" href="editorial-theme.css?v=20261119-a11y1">
 </head>
@@ -116,13 +116,12 @@
           <a href="#overseas-approval" data-tab="overseas-approval" class="nav-link">해외 인허가</a>
         </div>
       </div>
-      <div class="nav-group" data-tabs="compare biomarkers trials daily-reports">
+      <div class="nav-group" data-tabs="compare biomarkers trials">
         <button type="button" class="nav-group-label" aria-expanded="false">연구설계 <span class="nav-caret" aria-hidden="true">▾</span></button>
         <div class="nav-dropdown">
           <a href="#compare" data-tab="compare" class="nav-link">기능성별 비교</a>
           <a href="#biomarkers" data-tab="biomarkers" class="nav-link">기능성별 프로토콜</a>
           <a href="#trials" data-tab="trials" class="nav-link">임상정보 데이터베이스</a>
-          <a href="#daily-reports" data-tab="daily-reports" class="nav-link">Daily 원료 보고서</a>
         </div>
       </div>
       <div class="nav-group" data-tabs="market stats funding news events">
@@ -380,7 +379,7 @@
           <section><h3>개발검토</h3><a href="#precheck" data-goto="precheck">원료 Pre-Check</a><a href="#devmap" data-goto="devmap">개발방향 매핑</a><a href="#material-dev" data-goto="material-dev">원료 개발 가이드</a><a href="#whitespace" data-goto="whitespace">화이트스페이스맵</a></section>
           <section><h3>원료·제품 DB</h3><a href="#ingredients" data-goto="ingredients">개별·고시형 원료</a><a href="#foodraw" data-goto="foodraw">식품원료목록</a><a href="#temp-approval" data-goto="temp-approval">한시적 인정 원료</a><a href="#blocked" data-goto="blocked">반입차단 원료</a><a href="#gmo-ingredients" data-goto="gmo-ingredients">GMO 심사 원료</a><a href="#products" data-goto="products">신규 등록 제품</a></section>
           <section><h3>규제·인허가</h3><a href="#laws" data-goto="laws">법령·공전·가이드라인</a><a href="#overseas-approval" data-goto="overseas-approval">해외 인허가</a><a href="#nifds" data-goto="nifds">심의 관련</a><a href="#review-guide" data-goto="review-guide">심의 길라잡이</a><a href="#minutes" data-goto="minutes">건기식 심의 회의록</a><a href="#gmo-minutes" data-goto="gmo-minutes">GMO 회의록</a></section>
-          <section><h3>연구설계</h3><a href="#compare" data-goto="compare">기능성별 원료 비교</a><a href="#biomarkers" data-goto="biomarkers">기능성별 프로토콜</a><a href="#trials" data-goto="trials">임상정보 DB</a><a href="#daily-reports" data-goto="daily-reports">Daily 원료 보고서</a></section>
+          <section><h3>연구설계</h3><a href="#compare" data-goto="compare">기능성별 원료 비교</a><a href="#biomarkers" data-goto="biomarkers">기능성별 프로토콜</a><a href="#trials" data-goto="trials">임상정보 DB</a></section>
           <section><h3>시장·동향</h3><a href="#market" data-goto="market">생산·매출 실적</a><a href="#stats" data-goto="stats">개별인정 승인통계</a><a href="#funding" data-goto="funding">건기식 R&amp;D 과제</a><a href="#news" data-goto="news">식품 뉴스</a><a href="#events" data-goto="events">학회·박람회</a></section>
         </div>
       </details>
@@ -1651,29 +1650,6 @@
     <div class="trials-detail" id="trials-detail"></div>
   </section>
 
-  <section id="daily-reports" class="tab-section">
-    <div class="section-title-row daily-report-head">
-      <div>
-        <span class="daily-report-eyebrow">DAILY INGREDIENT REVIEW</span>
-        <h2>Daily 원료 보고서</h2>
-        <p class="compare-intro">원문 근거와 개발 검토 결과를 원료별 상세 화면으로 누적 관리합니다.</p>
-      </div>
-      <span class="section-badge">HTML Archive</span>
-    </div>
-    <div class="daily-report-toolbar" aria-label="Daily 원료 보고서 검색 및 분류 영역">
-      <div><strong>발간 보고서</strong><span>원문 PDF 확보 · AI 근거 검토 · 원료별 상세 HTML 발간</span></div>
-      <label class="daily-report-search"><span class="sr-only">Daily 원료 보고서 검색</span><input type="search" id="daily-report-search" placeholder="원료명·기능성 검색"></label>
-      <span class="daily-report-count">0건</span>
-    </div>
-    <div class="daily-report-list" id="daily-report-list">
-      <div class="daily-report-empty">
-        <span>REPORT ARCHIVE</span>
-        <strong>발간 보고서를 불러오는 중</strong>
-        <p>원문 PDF가 확보되고 근거 검증을 통과한 보고서만 표시합니다.</p>
-      </div>
-    </div>
-  </section>
-
   <section id="compare" class="tab-section">
     <h2>기능성별 비교</h2>
     <p class="compare-intro">기능성 카드를 클릭하면 해당 원료들을 한 번에 비교할 수 있습니다.</p>
@@ -2585,7 +2561,7 @@
     <div id="account-logged-out">
       <span class="account-eyebrow">Protected Access</span>
       <h2 id="account-modal-title">관리자 로그인</h2>
-      <p>일반 서비스는 로그인 없이 이용할 수 있습니다. 이 로그인은 Daily 원료 검토보고서와 관리 기능 전용입니다.</p>
+      <p>일반 서비스는 로그인 없이 이용할 수 있습니다. 이 로그인은 관리 기능 전용입니다.</p>
       <div class="account-security-note" aria-label="로그인 보안 안내">
         <strong>보안·개인정보 보호 방식</strong>
         <span>Cloudflare가 이메일을 인증하며 사이트는 비밀번호를 저장하지 않습니다.</span>
@@ -2762,7 +2738,7 @@
   </div>
 </div>
 
-<script src="app-loader.js?v=20261130-logingate"></script>
+<script src="app-loader.js?v=20261130-nodaily"></script>
 <script src="simon.js?v=20260730-adminlock1"></script>
 <script src="pc-cinema.js?v=20261119-perf1"></script>
 <script src="feedback.js?v=20261119-local1"></script>

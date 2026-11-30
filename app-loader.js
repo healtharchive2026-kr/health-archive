@@ -9,7 +9,7 @@
     'data/status.js?v=20261119-perf1',
     'data/daily_quotes.js?v=20261119-perf1',
     'section-visuals.js?v=20261119-perf1',
-    'app.js?v=20261130-logingate'
+    'app.js?v=20261130-nodaily'
   ];
   let loadPromise;
 

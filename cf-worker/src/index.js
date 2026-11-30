@@ -1,5 +1,3 @@
-import { handleDailyReports, runDailyReportAgent } from './daily-reports.js';
-
 const ALLOWED_ORIGINS = new Set([
   'https://www.healtharchive.kr',
   'https://healtharchive.kr',
@@ -1287,13 +1285,6 @@ export default {
       if (updateResponse) return updateResponse;
     }
 
-    if (url.pathname === '/daily-reports' || url.pathname.startsWith('/daily-reports/') || url.pathname.startsWith('/admin/daily-reports/')) {
-      const dailyReportResponse = await handleDailyReports(request, env, url, origin, {
-        json, authJson, corsHeaders, readAuthorizedSession, secureEqual,
-      });
-      if (dailyReportResponse) return dailyReportResponse;
-    }
-
     const cutoff = Math.floor(Date.now() / 1000) - RETENTION_SECONDS;
     await env.DB.prepare('DELETE FROM posts WHERE created_at < ?').bind(cutoff).run();
 
@@ -1348,22 +1339,5 @@ export default {
     }
 
     return json({ error: 'Not found' }, 404, origin);
-  },
-
-  async scheduled(controller, env) {
-    try {
-      await runDailyReportAgent(env);
-    } catch (error) {
-      console.error('daily report agent failed', error);
-      // 재시도 크론(하루 5회)마다 메일이 가지 않도록 마지막 회차(00:12 UTC)에서만 알린다.
-      if (controller.cron === '2,12 0 * * *' && new Date().getUTCMinutes() >= 12) {
-        await env.ACCESS_NOTIFY?.send({
-          from: 'no-reply@healtharchive.kr',
-          to: 'healtharchive2026@gmail.com',
-          subject: '[HealthArchive] Daily 원료 보고서 생성 실패',
-          text: `오늘 재시도 구간(08:32~09:12 KST)에서 모두 실패했습니다.\n\n오류: ${error?.message || error}`,
-        }).catch(mailError => console.error('daily report failure mail failed', mailError));
-      }
-    }
   },
 };

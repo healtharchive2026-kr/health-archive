@@ -69,7 +69,6 @@ const HOME_TAB_LABELS = {
   compare: '기능성별 비교',
   biomarkers: '기능성별 프로토콜',
   trials: '임상정보 데이터베이스',
-  'daily-reports': 'Daily 원료 보고서',
   products: '신규 등록 제품',
   market: '생산·매출 실적',
   stats: '개별인정 승인통계',
@@ -1391,7 +1390,7 @@ function renderProtectedAccountState(authenticated) {
 const ACCOUNT_MODAL_COPY = {
   admin: {
     title: '관리자 로그인',
-    text: '일반 서비스는 로그인 없이 이용할 수 있습니다. 이 로그인은 Daily 원료 검토보고서와 관리 기능 전용입니다.',
+    text: '일반 서비스는 로그인 없이 이용할 수 있습니다. 이 로그인은 관리 기능 전용입니다.',
   },
   user: {
     title: '사용자 로그인',
@@ -2759,9 +2758,6 @@ function initTabContent(tab) {
         case 'news':
           setupNews();
           break;
-        case 'daily-reports':
-          loadDailyReports();
-          break;
         case 'products':
           setupProducts();
           break;
@@ -3891,8 +3887,8 @@ function setupTabs() {
   const menuToggle = document.querySelector('.mobile-menu-toggle');
   const mainNav = document.getElementById('main-nav');
   const navGroups = Array.from(document.querySelectorAll('.nav-group'));
-  const adminOnlyTabs = new Set(['daily-reports']);
-  const strictAdminTabs = new Set(['daily-reports']);
+  const adminOnlyTabs = new Set();
+  const strictAdminTabs = new Set();
   const publicTabs = new Set(
     Array.from(sections, section => section.id)
       .filter(tab => tab && !adminOnlyTabs.has(tab))
@@ -4649,80 +4645,6 @@ function newsSourceRows(source) {
   const config = NEWS_REFRESH_SOURCES[source.key];
   const refreshed = config ? window[config.global] : null;
   return Array.isArray(refreshed) ? refreshed : source.data();
-}
-
-let dailyReports = [];
-
-function dailyReportDetailUrl(item) {
-  return item.detailUrl || (item.id ? `${PROTECTED_AUTH_API}/daily-reports/${encodeURIComponent(item.id)}` : item.reportUrl || '');
-}
-
-function renderDailyReports() {
-  const list = document.getElementById('daily-report-list');
-  const count = document.querySelector('.daily-report-count');
-  const search = document.getElementById('daily-report-search');
-  if (!list || !count) return;
-  const query = String(search?.value || '').trim().toLowerCase();
-  const filtered = dailyReports.filter(item => [
-    item.ingredient, item.scientificName, item.ingredientType, item.functionality,
-    item.verdict, item.summary, item.sourceType, item.sourceTitle, item.sourceTitleKo,
-    ...(Array.isArray(item.conclusions) ? item.conclusions : []),
-  ].some(value => String(value || '').toLowerCase().includes(query)));
-  count.textContent = `${filtered.length.toLocaleString('ko-KR')}건`;
-  if (!filtered.length) {
-    list.innerHTML = `<div class="daily-report-empty"><span>REPORT ARCHIVE</span><strong>${query ? '검색 결과 없음' : '발간 대기 중'}</strong><p>${query ? '다른 원료명이나 기능성으로 검색해 주세요.' : '원문 PDF 확보와 검증을 완료한 보고서가 순차적으로 등록됩니다.'}</p></div>`;
-    return;
-  }
-  list.innerHTML = filtered.map(item => {
-    const sourceType = item.sourceType || '시험유형 확인 필요';
-    const sourceTypeClass = sourceType === '인체적용시험' ? 'clinical' : sourceType === '동물시험' ? 'animal' : 'other';
-    const grade = ['A', 'B', 'C'].includes(item.grade) ? item.grade : '-';
-    const gradeDescription = grade === 'A' ? '사람 대상 무작위 대조시험' : grade === 'B' ? '기타 사람 대상 근거' : grade === 'C' ? '동물·비임상 근거' : '근거등급 확인 필요';
-    const conclusions = (Array.isArray(item.conclusions) ? item.conclusions : []).slice(0, 3);
-    return `
-    <article class="daily-report-card">
-      <div class="daily-report-card-date"><strong>${escapeHtml(item.date || '-')}</strong><span>${escapeHtml(item.sourcePmcid || 'SOURCE')}</span></div>
-      <div class="daily-report-card-main">
-        <div class="daily-report-card-kicker"><span class="daily-evidence-tag ${sourceTypeClass}">${escapeHtml(sourceType)}</span><b class="daily-evidence-grade grade-${escapeHtml(grade.toLowerCase())}" title="${escapeHtml(gradeDescription)}">근거 ${escapeHtml(grade)}</b><span>${escapeHtml(item.ingredientType || '원료 유형 확인 필요')}</span></div>
-        <h3><a href="${escapeHtml(dailyReportDetailUrl(item))}" target="_blank" rel="noopener">${escapeHtml(item.ingredient || '원료명 확인 필요')}</a></h3>
-        <p class="daily-report-scientific"><i>${escapeHtml(item.scientificName || '확인 필요')}</i> · ${escapeHtml(item.functionality || '기능성 확인 필요')}</p>
-        <p class="daily-report-paper-title">${escapeHtml(item.sourceTitleKo || '한글 번역명 확인 필요')}</p>
-        <small class="daily-report-paper-original">${escapeHtml(item.sourceTitle || '영문 논문명 확인 필요')}</small>
-        <div class="daily-report-publication"><span>${escapeHtml(item.sourceJournal || '저널 확인 필요')}</span><b>${escapeHtml(item.sourcePubDate || '게재일 확인 필요')}</b></div>
-        <ul class="daily-report-conclusions">${(conclusions.length ? conclusions : ['논문 결론 확인 필요']).map(value => `<li>${escapeHtml(value)}</li>`).join('')}</ul>
-      </div>
-      <div class="daily-report-card-actions">
-        <span>${escapeHtml(item.verdict || '검토 필요')}</span>
-        <a class="primary" href="${escapeHtml(dailyReportDetailUrl(item))}" target="_blank" rel="noopener">상세 보고서</a>
-        <a href="${escapeHtml(item.sourcePdfUrl)}" target="_blank" rel="noopener">원문 PDF</a>
-      </div>
-    </article>`;
-  }).join('');
-}
-
-async function loadDailyReports() {
-  const search = document.getElementById('daily-report-search');
-  if (search && !search.dataset.bound) {
-    search.dataset.bound = '1';
-    search.addEventListener('input', renderDailyReports);
-  }
-  try {
-    const response = await fetch(`${PROTECTED_AUTH_API}/daily-reports`, {
-      credentials: 'include',
-      cache: 'no-store',
-    });
-    if (!response.ok) throw new Error(`Daily report API ${response.status}`);
-    const payload = await response.json();
-    dailyReports = (Array.isArray(payload.reports) ? payload.reports : []).slice().sort((a, b) => (
-      String(b.date || '').localeCompare(String(a.date || ''))
-      || String(b.publishedAt || '').localeCompare(String(a.publishedAt || ''))
-      || String(b.id || '').localeCompare(String(a.id || ''))
-    ));
-  } catch (error) {
-    console.error('loadDailyReports failed', error);
-    dailyReports = [];
-  }
-  renderDailyReports();
 }
 
 function refreshNewsSources() {
