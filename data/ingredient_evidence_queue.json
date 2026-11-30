@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T19:21:09+09:00",
+  "updatedAt": "2026-11-30T17:16:12+09:00",
   "items": {
     "제2026-20호": {
       "noticeNo": "제2026-20호",
@@ -515,7 +515,7 @@
       ],
       "status": "published",
       "decision": "approved_sources",
-      "checkedAt": "2026-11-20T09:31:20+09:00",
+      "checkedAt": "2026-11-30T17:16:12+09:00",
       "candidateCount": 2,
       "candidates": [
         {
