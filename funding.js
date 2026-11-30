@@ -344,7 +344,18 @@
   }
 
   window.initFundingTracker = async function initFundingTracker() {
-    if (!(await protectedAuthStatus())) return;
+    if (!(await protectedAuthStatus())) {
+      const label = document.getElementById('funding-sync-label');
+      const count = document.getElementById('funding-result-count');
+      const list = document.getElementById('funding-list');
+      if (label) label.textContent = '회원 전용 자료입니다.';
+      if (count) count.textContent = '로그인하면 국책과제 공고를 볼 수 있습니다.';
+      if (list) {
+        list.innerHTML = '<button type="button" class="user-login-trigger" data-funding-login>사용자 로그인 · 이메일 가입</button>';
+        list.querySelector('[data-funding-login]').addEventListener('click', () => document.getElementById('user-login-trigger')?.click());
+      }
+      return;
+    }
     if (!state.initialized) {
       state.initialized = true;
       readFiltersFromUrl();

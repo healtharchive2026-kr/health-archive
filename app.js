@@ -13,7 +13,7 @@ const scriptLoadPromises = new Map();
 const tabInitPromises = new Map();
 const TAB_SCRIPT_DEPS = {
   market: ['libs/chart.umd.js', 'data/market_explorer_data.js?v=20260903-market1', 'market.js?v=20260903-market1'],
-  funding: ['funding.js?v=20260716-member-access1'],
+  funding: ['funding.js?v=20261130-logingate'],
   stats: ['libs/chart.umd.js'],
   ingredients: ['data/ingredient_function_summaries.js?v=20261124-summary2025'],
   compare: ['data/guidelines.js?v=20260929-growth', 'data/biomarker_protocols.js?v=20261001-protocolfix1'],
