@@ -544,7 +544,15 @@ def generate_js(registry: dict[str, Any]) -> None:
     lines.append("};")
     for alias, target in (registry.get("aliases") or {}).items():
         lines.append(f"INGREDIENT_FUNCTION_SUMMARIES[{json.dumps(alias, ensure_ascii=False)}] = INGREDIENT_FUNCTION_SUMMARIES[{json.dumps(target, ensure_ascii=False)}];")
-    JS_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    output = "\n".join(lines) + "\n"
+    # 사이트 매핑은 registry만으로 재생성되므로, 기존 항목이 registry에 없으면 덮어쓰지 않고 멈춘다
+    # (2026-11-24 수동 추가분 18건이 이 경로로 삭제된 사고 재발 방지).
+    notice_key = re.compile(r'"(제\d{4}-\d{1,3}호)"')
+    existing = set(notice_key.findall(JS_PATH.read_text(encoding="utf-8"))) if JS_PATH.exists() else set()
+    dropped = sorted(existing - set(notice_key.findall(output)), key=notice_sort_key)
+    if dropped:
+        raise SystemExit(f"ingredient_function_summaries.js 항목이 삭제됩니다: {', '.join(dropped)} — registry에 먼저 추가하세요.")
+    JS_PATH.write_text(output, encoding="utf-8")
 
 
 def select_candidates(candidates: list[dict[str, Any]], override: dict[str, Any], auto: bool) -> tuple[list[dict[str, Any]], str]:

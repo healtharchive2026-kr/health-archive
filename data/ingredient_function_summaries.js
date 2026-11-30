@@ -79,6 +79,48 @@ var INGREDIENT_FUNCTION_SUMMARIES = {
       { label: "세포·동물 1", file: "2026-1/cell-animal-1.pdf" }
     ]
   },
+  "제2025-67호": {
+    summary: "2025-67/summary.pdf",
+    evidence: [
+      { label: "인체 1", file: "2025-67/human-1.pdf" },
+      { label: "동물 1", file: "2025-67/animal-1.pdf" }
+    ]
+  },
+  "제2025-60호": {
+    summary: "2025-60/summary.pdf",
+    evidence: [
+      { label: "인체 1", file: "2025-60/human-1.pdf" },
+      { label: "세포·동물 1", file: "2025-60/cell-animal-1.pdf" }
+    ]
+  },
+  "제2025-55호": {
+    summary: "2025-55/summary.pdf",
+    evidence: [
+      { label: "인체 1", file: "2025-55/human-1.pdf" },
+      { label: "세포·동물 1", file: "2025-55/cell-animal-1.pdf" }
+    ]
+  },
+  "제2025-51호": {
+    summary: "2025-51/summary.pdf",
+    evidence: [
+      { label: "인체 1", file: "2025-51/human-1.pdf" },
+      { label: "동물 1", file: "2025-51/animal-1.pdf" }
+    ]
+  },
+  "제2025-49호": {
+    summary: "2025-49/summary.pdf",
+    evidence: [
+      { label: "인체 1", file: "2025-49/human-1.pdf" },
+      { label: "동물 1", file: "2025-49/animal-1.pdf" }
+    ]
+  },
+  "제2025-46호": {
+    summary: "2025-46/summary.pdf",
+    evidence: [
+      { label: "인체 1", file: "2025-46/human-1.pdf" },
+      { label: "세포·동물 1", file: "2025-46/cell-animal-1.pdf" }
+    ]
+  },
   "제2025-42호": {
     summary: "2025-42/summary.pdf",
     evidence: [
@@ -86,6 +128,55 @@ var INGREDIENT_FUNCTION_SUMMARIES = {
       { label: "동물 1", file: "2025-42/animal-1.pdf" },
       { label: "동물 2", file: "2025-42/animal-2.pdf" }
     ]
+  },
+  "제2025-36호": {
+    summary: "2025-36/summary.pdf",
+    evidence: [
+      { label: "인체 1", file: "2025-36/human-1.pdf" },
+      { label: "세포·동물 1", file: "2025-36/cell-animal-1.pdf" }
+    ]
+  },
+  "제2025-34호": {
+    summary: "2025-34/summary.pdf",
+    evidence: [
+      { label: "인체 1", file: "2025-34/human-1.pdf" },
+      { label: "세포·동물 1", file: "2025-34/cell-animal-1.pdf" }
+    ]
+  },
+  "제2025-33호": {
+    summary: "2025-33/summary.pdf",
+    evidence: [
+      { label: "인체 1", file: "2025-33/human-1.pdf" },
+      { label: "세포·동물 1", file: "2025-33/cell-animal-1.pdf" },
+      { label: "세포·동물 2", file: "2025-33/cell-animal-2.pdf" }
+    ]
+  },
+  "제2025-32호": {
+    summary: "2025-32/summary.pdf",
+    evidence: [
+      { label: "인체 1", file: "2025-32/human-1.pdf" },
+      { label: "세포·동물 1", file: "2025-32/cell-animal-1.pdf" }
+    ]
+  },
+  "제2025-16호": {
+    summary: "2025-16/summary.pdf",
+    evidence: [
+      { label: "인체 1", file: "2025-16/human-1.pdf" },
+      { label: "세포·동물 1", file: "2025-16/cell-animal-1.pdf" }
+    ]
+  },
+  "제2025-5호": {
+    summary: "2025-5/summary.pdf",
+    evidence: [
+      { label: "인체 1", file: "2025-5/human-1.pdf" },
+      { label: "세포·동물 1", file: "2025-5/cell-animal-1.pdf" }
+    ]
   }
 };
 INGREDIENT_FUNCTION_SUMMARIES["제2026-14호"] = INGREDIENT_FUNCTION_SUMMARIES["제2026-13호"];
+INGREDIENT_FUNCTION_SUMMARIES["제2025-6호"] = INGREDIENT_FUNCTION_SUMMARIES["제2025-5호"];
+INGREDIENT_FUNCTION_SUMMARIES["제2025-47호"] = INGREDIENT_FUNCTION_SUMMARIES["제2025-46호"];
+INGREDIENT_FUNCTION_SUMMARIES["제2025-53호"] = INGREDIENT_FUNCTION_SUMMARIES["제2025-51호"];
+INGREDIENT_FUNCTION_SUMMARIES["제2025-54호"] = INGREDIENT_FUNCTION_SUMMARIES["제2025-51호"];
+INGREDIENT_FUNCTION_SUMMARIES["제2025-61호"] = INGREDIENT_FUNCTION_SUMMARIES["제2025-60호"];
+INGREDIENT_FUNCTION_SUMMARIES["제2025-62호"] = INGREDIENT_FUNCTION_SUMMARIES["제2025-60호"];
