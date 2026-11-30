@@ -27,8 +27,8 @@
     "error": null
   },
   "news": {
-    "lastRun": "2026-11-30 17:33:57",
-    "lastSuccess": "2026-11-30 17:33:57",
+    "lastRun": "2026-11-30 17:42:51",
+    "lastSuccess": "2026-11-30 17:42:51",
     "timezone": "Asia/Seoul",
     "count": 71,
     "newCount": 0,
@@ -36,8 +36,8 @@
     "error": null
   },
   "news_mfds": {
-    "lastRun": "2026-11-30 17:34:09",
-    "lastSuccess": "2026-11-30 17:34:09",
+    "lastRun": "2026-11-30 17:43:01",
+    "lastSuccess": "2026-11-30 17:43:01",
     "timezone": "Asia/Seoul",
     "count": 75,
     "newCount": 0,
@@ -45,8 +45,8 @@
     "error": null
   },
   "news_nutraingredients": {
-    "lastRun": "2026-11-30 17:34:10",
-    "lastSuccess": "2026-11-30 17:34:10",
+    "lastRun": "2026-11-30 17:43:02",
+    "lastSuccess": "2026-11-30 17:43:02",
     "timezone": "Asia/Seoul",
     "count": 696,
     "newCount": 0,
@@ -54,8 +54,8 @@
     "error": null
   },
   "news_supplysidesj": {
-    "lastRun": "2026-11-30 17:34:11",
-    "lastSuccess": "2026-11-30 17:34:11",
+    "lastRun": "2026-11-30 17:43:03",
+    "lastSuccess": "2026-11-30 17:43:03",
     "timezone": "Asia/Seoul",
     "count": 184,
     "newCount": 0,
@@ -63,8 +63,8 @@
     "error": null
   },
   "news_nutritioninsight": {
-    "lastRun": "2026-11-30 17:34:12",
-    "lastSuccess": "2026-11-30 17:34:12",
+    "lastRun": "2026-11-30 17:43:04",
+    "lastSuccess": "2026-11-30 17:43:04",
     "timezone": "Asia/Seoul",
     "count": 534,
     "newCount": 0,
@@ -108,8 +108,8 @@
     "error": null
   },
   "news_kfri": {
-    "lastRun": "2026-11-30 17:34:08",
-    "lastSuccess": "2026-11-30 17:34:08",
+    "lastRun": "2026-11-30 17:42:59",
+    "lastSuccess": "2026-11-30 17:42:59",
     "timezone": "Asia/Seoul",
     "count": 96,
     "newCount": 0,
