@@ -438,6 +438,37 @@ async function notifyAccessRequest(env, requestData) {
   }
 }
 
+// GitHub Actions 실패 알림: 업데이트 토큰으로 인증된 요청만 관리자 메일로 보낸다.
+async function handleAdminNotify(request, env, origin) {
+  if (request.method !== 'POST') return null;
+  const authorization = request.headers.get('Authorization') || '';
+  const expected = env.PROTECTED_UPDATE_TOKEN ? `Bearer ${env.PROTECTED_UPDATE_TOKEN}` : '';
+  if (!expected || !(await secureEqual(authorization, expected))) {
+    return authJson({ error: 'Unauthorized' }, 401, origin);
+  }
+  if (!env.ACCESS_NOTIFY) return authJson({ error: '메일 발송이 설정되지 않았습니다.' }, 503, origin);
+  let body;
+  try {
+    body = await request.json();
+  } catch (error) {
+    return authJson({ error: '잘못된 요청입니다.' }, 400, origin);
+  }
+  const subject = cleanFormValue(body.subject, 160) || '자동 작업 알림';
+  const text = String(body.text || '').slice(0, 4000);
+  try {
+    await env.ACCESS_NOTIFY.send({
+      from: 'no-reply@healtharchive.kr',
+      to: 'healtharchive2026@gmail.com',
+      subject: `[HealthArchive] ${subject}`,
+      text,
+    });
+    return authJson({ ok: true }, 200, origin);
+  } catch (error) {
+    console.error('admin notify failed', error);
+    return authJson({ error: '메일 발송에 실패했습니다.' }, 502, origin);
+  }
+}
+
 async function handleAccessRequest(request, env, origin) {
   if (request.method !== 'POST') return null;
   if (!env.AUTH_SECRET) return json({ error: '신청 서비스가 준비되지 않았습니다.' }, 503, origin);
@@ -1193,6 +1224,11 @@ export default {
       if (authResponse) return authResponse;
     }
 
+    if (url.pathname === '/admin/notify') {
+      const notifyResponse = await handleAdminNotify(request, env, origin);
+      if (notifyResponse) return notifyResponse;
+    }
+
     if (url.pathname === '/access-requests') {
       const accessRequestResponse = await handleAccessRequest(request, env, origin);
       if (accessRequestResponse) return accessRequestResponse;
@@ -1319,6 +1355,15 @@ export default {
       await runDailyReportAgent(env);
     } catch (error) {
       console.error('daily report agent failed', error);
+      // 재시도 크론(하루 5회)마다 메일이 가지 않도록 마지막 회차(00:12 UTC)에서만 알린다.
+      if (controller.cron === '2,12 0 * * *' && new Date().getUTCMinutes() >= 12) {
+        await env.ACCESS_NOTIFY?.send({
+          from: 'no-reply@healtharchive.kr',
+          to: 'healtharchive2026@gmail.com',
+          subject: '[HealthArchive] Daily 원료 보고서 생성 실패',
+          text: `오늘 재시도 구간(08:32~09:12 KST)에서 모두 실패했습니다.\n\n오류: ${error?.message || error}`,
+        }).catch(mailError => console.error('daily report failure mail failed', mailError));
+      }
     }
   },
 };

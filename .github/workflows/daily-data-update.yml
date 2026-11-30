@@ -211,3 +211,17 @@ jobs:
 
           python scripts/validate_update_status.py || failed=1
           exit "$failed"
+
+      - name: Notify failure by email
+        if: failure()
+        env:
+          PROTECTED_UPDATE_TOKEN: ${{ secrets.PROTECTED_UPDATE_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          jq -n --arg s "자동 업데이트 실패: ${GITHUB_WORKFLOW}" \
+            --arg t "워크플로: ${GITHUB_WORKFLOW}"$'\n'"실행 시각(UTC): $(date -u '+%F %T')"$'\n'"로그: ${RUN_URL}" \
+            '{subject:$s,text:$t}' \
+          | curl --silent --show-error -X POST \
+              -H "Authorization: Bearer ${PROTECTED_UPDATE_TOKEN}" \
+              -H "Content-Type: application/json" \
+              --data-binary @- https://api.healtharchive.kr/admin/notify || true
