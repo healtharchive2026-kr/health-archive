@@ -1090,7 +1090,7 @@ async function handleProtectedUpdate(request, env, url, origin) {
   } catch (error) {
     return authJson({ error: '유효한 JSON이 아닙니다.' }, 400, origin);
   }
-  if (payload.length > 1024 * 1024) return authJson({ error: '자료가 너무 큽니다.' }, 413, origin);
+  if (payload.length > 8 * 1024 * 1024) return authJson({ error: '자료가 너무 큽니다.' }, 413, origin);
   await env.PRIVATE_DATA.put(`protected/${key}.json`, payload, {
     httpMetadata: { contentType: 'application/json; charset=utf-8' },
   });
