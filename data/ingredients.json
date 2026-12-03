@@ -11809,7 +11809,9 @@
     "efficacy": "체지방 감소에 도움을 줄 수 있음",
     "dailyIntake": "Lacticaseibacillus paracasei BEPC22와 Lactiplantibacillus plantarum BELP53의 프로바이오틱스 복합물(BN-202M)로서 5.0 × 1010 CFU/일",
     "report": "제2026-22호.pdf",
-    "id": 843
+    "id": 843,
+    "year": 2026,
+    "approvalDate": "2026.7.3."
   },
   {
     "name": "하고초추출분말",
@@ -11819,7 +11821,9 @@
     "efficacy": "전립선 건강의 유지에 도움을 줄 수 있음",
     "dailyIntake": "하고초추출분말로서 550 mg/일",
     "report": "제2026-21호.pdf",
-    "id": 844
+    "id": 844,
+    "year": 2026,
+    "approvalDate": "2026.7.3."
   },
   {
     "name": "블랙라즈베리한속단추출복합분말",
@@ -11829,7 +11833,9 @@
     "efficacy": "노화로 인해 감소될 수 있는 근력 유지에 도움을 줄 수 있음",
     "dailyIntake": "블랙라즈베리한속단추출복합분말로서 1,813 mg/일",
     "report": "제2026-27호.pdf",
-    "id": 845
+    "id": 845,
+    "year": 2026,
+    "approvalDate": "2026.8.26."
   },
   {
     "name": "Lactiplantibacillus plantarum NK151과 Bifidobacterium bifidum NK175의 프로바이오틱스 복합물(LB101)",
@@ -11839,7 +11845,9 @@
     "efficacy": "건조한 눈을 개선하여 눈 건강에 도움을 줄 수 있음",
     "dailyIntake": "Lactiplantibacillus plantarum NK151과 Bifidobacterium bifidum NK175의 프로바이오틱스 복합물(LB101)로서 1.0 × 1010 CFU/일",
     "report": "제2026-26호.pdf",
-    "id": 846
+    "id": 846,
+    "year": 2026,
+    "approvalDate": "2026.8.26."
   },
   {
     "name": "고소애가수분해물",
@@ -11849,7 +11857,9 @@
     "efficacy": "노화로 인해 감소될 수 있는 근력 유지에 도움을 줄 수 있음",
     "dailyIntake": "고소애가수분해물로서 2,000 mg/일",
     "report": "제2026-25호.pdf",
-    "id": 847
+    "id": 847,
+    "year": 2026,
+    "approvalDate": "2026.8.26."
   },
   {
     "name": "돼지뇌효소가수분해물",
@@ -11859,17 +11869,21 @@
     "efficacy": "기억력 개선에 도움을 줄 수 있음",
     "dailyIntake": "돼지뇌효소가수분해물로서 250 mg/일",
     "report": "제2026-24호.pdf",
-    "id": 848
+    "id": 848,
+    "year": 2026,
+    "approvalDate": "2026.8.26."
   },
   {
     "name": "연어코연골추출물",
     "noticeNo": "제2026-23호",
     "company": "종근당건강(주)",
-    "category": "관절 건강",
-    "efficacy": "",
+    "category": "피부 건강",
+    "efficacy": "피부 보습에 도움을 줄 수 있음 - 자외선에 의한 피부손상으로부터 피부건강 유지에 도움을 줄 수 있음",
     "dailyIntake": "연어코연골추출물 50 mg/일",
     "report": "제2026-23호.pdf",
-    "id": 849
+    "id": 849,
+    "year": 2026,
+    "approvalDate": "2026.7.3."
   },
   {
     "name": "천마추출물",
@@ -11879,17 +11893,21 @@
     "efficacy": "기억력 개선에 도움을 줄 수 있음",
     "dailyIntake": "천마추출물로서 500 mg/일",
     "report": null,
-    "id": 850
+    "id": 850,
+    "year": 2026,
+    "approvalDate": "2026.10.1."
   },
   {
     "name": "Lacticaseibacillus paracasei subsp. paracasei ABF21013 프로바이오틱스(ACE-01)",
     "noticeNo": "제2026-33호",
     "company": "㈜에이스바이옴",
-    "category": "",
-    "efficacy": "",
+    "category": "피부 건강",
+    "efficacy": "피부 보습에 도움을 줄 수 있음 - 자외선에 의한 피부손상으로부터 피부건강 유지에 도움을 줄 수 있음",
     "dailyIntake": "Lacticaseibacillus paracasei subsp. paracasei ABF21013 프로바이오틱스(ACE-01)로서 1.0 × 1010 CFU/일",
     "report": null,
-    "id": 851
+    "id": 851,
+    "year": 2026,
+    "approvalDate": "2026.10.1."
   },
   {
     "name": "황칠나무잎추출물",
@@ -11899,7 +11917,9 @@
     "efficacy": "잇몸 건강에 도움을 줄 수 있음",
     "dailyIntake": "황칠나무잎추출물로서 100 mg/일",
     "report": null,
-    "id": 852
+    "id": 852,
+    "year": 2026,
+    "approvalDate": "2026.10.1."
   },
   {
     "name": "황칠나무잎추출물",
@@ -11909,7 +11929,9 @@
     "efficacy": "잇몸 건강에 도움을 줄 수 있음",
     "dailyIntake": "황칠나무잎추출물로서 100 mg/일",
     "report": null,
-    "id": 853
+    "id": 853,
+    "year": 2026,
+    "approvalDate": "2026.10.1."
   },
   {
     "name": "무청추출분말(RGE)",
@@ -11919,7 +11941,9 @@
     "efficacy": "체지방 감소에 도움을 줄 수 있음",
     "dailyIntake": "무청추출분말(RGE)로서 500 mg/일",
     "report": null,
-    "id": 854
+    "id": 854,
+    "year": 2026,
+    "approvalDate": "2026.10.1."
   },
   {
     "name": "목련꽃봉오리추출물",
@@ -11929,7 +11953,9 @@
     "efficacy": "잇몸 건강에 도움을 줄 수 있음",
     "dailyIntake": "목련꽃봉오리추출물로서 450 mg/일",
     "report": null,
-    "id": 855
+    "id": 855,
+    "year": 2026,
+    "approvalDate": "2026.10.1."
   },
   {
     "name": "차즈기추출물",
@@ -11939,6 +11965,104 @@
     "efficacy": "노화로 인해 저하된 인지기능 개선에 도움을 줄 수 있음",
     "dailyIntake": "차즈기추출물로서 500 mg/일",
     "report": null,
-    "id": 856
+    "id": 856,
+    "year": 2026,
+    "approvalDate": "2026.10.1."
+  },
+  {
+    "name": "증숙생강추출분말(GGE03)",
+    "noticeNo": "제2026-42호",
+    "year": 2026,
+    "approvalDate": "2026.11.24.",
+    "company": "주식회사 쓰리에이치랩스",
+    "category": "위 건강",
+    "efficacy": "위 점막을 보호하여 위 건강에 도움을 줄 수 있음",
+    "dailyIntake": "증숙생강추출분말(GGE03)로서 480 mg/일",
+    "report": null,
+    "id": 857
+  },
+  {
+    "name": "레몬버베나·히비스커스추출복합물",
+    "noticeNo": "제2026-41호",
+    "year": 2026,
+    "approvalDate": "2026.11.24.",
+    "company": "수안뉴트라코리아 주식회사",
+    "category": "체지방 감소",
+    "efficacy": "체지방 감소에 도움을 줄 수 있음",
+    "dailyIntake": "레몬버베나·히비스커스추출복합물로서 500 mg/일",
+    "report": null,
+    "id": 858
+  },
+  {
+    "name": "2’-O-푸코실락토오스(2’-FL)",
+    "noticeNo": "제2026-40호",
+    "year": 2026,
+    "approvalDate": "2026.11.24.",
+    "company": "㈜에이피테크놀로지",
+    "category": "인지 개선",
+    "efficacy": "노화로 인해 저하된 인지기능 개선에 도움을 줄 수 있음",
+    "dailyIntake": "2’-O-푸코실락토오스로서 3 g/일",
+    "report": null,
+    "id": 859
+  },
+  {
+    "name": "어린배추출물",
+    "noticeNo": "제2026-39호",
+    "year": 2026,
+    "approvalDate": "2026.11.24.",
+    "company": "㈜바이오포트코리아",
+    "category": "호흡기 건강",
+    "efficacy": "기관, 기관지 상태(기침ㆍ가래 등) 개선에 도움을 줄 수 있음",
+    "dailyIntake": "어린배추출물로서 1,500 mg/일",
+    "report": null,
+    "id": 860
+  },
+  {
+    "name": "노루궁뎅이버섯추출분말",
+    "noticeNo": "제2026-38호",
+    "year": 2026,
+    "approvalDate": "2026.11.24.",
+    "company": "㈜두본(서울지점)",
+    "category": "인지 개선",
+    "efficacy": "노화로 인해 저하된 인지기능 개선에 도움을 줄 수 있음",
+    "dailyIntake": "노루궁뎅이버섯추출분말로서 1,000 mg/일",
+    "report": null,
+    "id": 861
+  },
+  {
+    "name": "병풀추출물",
+    "noticeNo": "제2026-37호",
+    "year": 2026,
+    "approvalDate": "2026.11.24.",
+    "company": "주식회사 쓰리에이치랩스",
+    "category": "피부 건강",
+    "efficacy": "피부보습에 도움을 줄 수 있음 - 자외선에 의한 피부손상으로부터 피부 건강 유지에 도움을 줄 수 있음",
+    "dailyIntake": "병풀추출물로서 200 mg/일",
+    "report": null,
+    "id": 862
+  },
+  {
+    "name": "계피줄기껍질추출물",
+    "noticeNo": "제2026-36호",
+    "year": 2026,
+    "approvalDate": "2026.11.24.",
+    "company": "주식회사 씨에이치랩스",
+    "category": "위 건강",
+    "efficacy": "위 점막을 보호하여 위 건강에 도움을 줄 수 있음",
+    "dailyIntake": "계피줄기껍질추출물로서 250 mg/일",
+    "report": null,
+    "id": 863
+  },
+  {
+    "name": "왕느릅나무껍질추출분말(E50)",
+    "noticeNo": "제2026-35호",
+    "year": 2026,
+    "approvalDate": "2026.11.24.",
+    "company": "주식회사 닥터오레고닌",
+    "category": "근력 개선",
+    "efficacy": "노화로 인해 감소될 수 있는 근력 유지에 도움을 줄 수 있음 - 노화로 인해 감소될 수 있는 근기능 유지에 도움을 줄 수 있음",
+    "dailyIntake": "왕느릅나무껍질추출분말(E50)로서 680 mg/일",
+    "report": null,
+    "id": 864
   }
 ]

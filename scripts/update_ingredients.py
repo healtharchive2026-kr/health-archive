@@ -204,28 +204,34 @@ def fetch_detail(ntctxt_no):
         return clean_text(val)
 
     def field_bulleted(label):
-        # 일부 게시물은 "○ 기능성내용<br> - 항목1<br> - 항목2<br> ○ 다음필드..." 처럼
-        # 콜론 없이 줄바꿈 + 불릿 목록으로 오는 경우가 있어 별도로 처리한다.
-        fm = re.search(rf'○\s*{label}\s*(?:&nbsp;)?\s*(?:<br\s*/?>)?\s*(.+?)(?:○\s|$)', block, re.S)
+        # 기능성이 여러 개면 "○ 기능성내용 :&nbsp;" 뒤 <div>마다 "&nbsp;-&nbsp; 항목"으로 온다.
+        fm = re.search(rf'○\s*{label}(.*?)(?=○|$)', block, re.S)
         if not fm:
             return ''
-        raw = fm.group(1)
-        items = re.findall(r'-\s*([^<]+?)(?:<br|$)', raw)
-        items = [clean_text(i) for i in items if clean_text(i)]
-        return ' - '.join(items)
+        lines = [clean_text(t) for t in re.sub(r'<[^>]+>', '\n', fm.group(1)).split('\n')]
+        items = [t.lstrip('-').strip() for t in lines if t.startswith('-')]
+        return ' - '.join(i for i in items if i)
 
     name = field('원료명')
     notice_raw = field('인정번호')
     company = field('업체명')
-    efficacy = field('기능성내용') or field_bulleted('기능성내용')
+    efficacy = clean_text(field('기능성내용')) or field_bulleted('기능성내용')
     daily_intake = field('일일섭취량')
 
     notice_no = normalize_notice(notice_raw) or normalize_notice(html)
+    # 인정번호 필드: "제2026-33호(2026.10.1.)" → 인정일
+    date_m = re.search(r'\((\d{4}\.\s*\d{1,2}\.\s*\d{1,2}\.?)\)', notice_raw)
+    approval_date = re.sub(r'\s+', '', date_m.group(1)) if date_m else ''
+    if approval_date and not approval_date.endswith('.'):
+        approval_date += '.'
+    year_m = re.search(r'제(\d{4})-', notice_no or '')
     return {
         'name': name,
         'noticeNo': notice_no,
+        'year': int(year_m.group(1)) if year_m else None,
+        'approvalDate': approval_date or None,
         'company': company,
-        'category': infer_category(f"{efficacy} {name}"),
+        'category': infer_category(efficacy) if efficacy else infer_category(name),
         'efficacy': efficacy,
         'dailyIntake': daily_intake,
         'report': None,
@@ -241,10 +247,27 @@ def main():
     max_id = max((r.get('id', 0) for r in ingredients), default=0)
 
     try:
-        items = fetch_list(show_cnt=20)
+        items = fetch_list(show_cnt=40)
     except Exception as e:
         log(f"ERROR fetching list: {e}")
         sys.exit(1)
+
+    # 최근 게시물 중 인정일·연도·기능성이 비어 있는 기존 레코드는 상세에서 빈 칸만 채운다.
+    by_notice = {r.get('noticeNo'): r for r in ingredients}
+    for item in items:
+        row = by_notice.get(normalize_notice(item.get('titl', '')))
+        if not row or all(str(row.get(k) or '').strip() for k in ('year', 'approvalDate', 'efficacy', 'category')):
+            continue
+        try:
+            detail = fetch_detail(item.get('ntctxt_no'))
+        except Exception as e:
+            log(f"WARN: failed to refill {row.get('noticeNo')}: {e}")
+            continue
+        for key in ('year', 'approvalDate', 'efficacy', 'category'):
+            if not str(row.get(key) or '').strip() and detail.get(key):
+                row[key] = detail[key]
+                filled_count += 1
+        time.sleep(1)
 
     new_count = 0
     radar_entries = []

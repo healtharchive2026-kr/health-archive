@@ -1,10 +1,10 @@
 {
   "ingredients": {
-    "lastRun": "2026-12-03 06:38:56",
-    "lastSuccess": "2026-12-03 06:38:56",
+    "lastRun": "2026-12-03 16:58:35",
+    "lastSuccess": "2026-12-03 16:58:35",
     "timezone": "Asia/Seoul",
-    "count": 856,
-    "newCount": 0,
+    "count": 864,
+    "newCount": 8,
     "success": true,
     "error": null
   },
