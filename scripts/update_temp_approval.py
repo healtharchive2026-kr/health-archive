@@ -119,7 +119,8 @@ def main():
         log(f'수집: {len(raw)}건')
         previous = read_records(JSON_FILE, JS_FILE)
         known = {str(item.get('seq')) for item in previous}
-        parsed = parse_items(raw)
+        # 인정번호 없는 게시물('새로운 식품원료 인정 현황' 등 공지)은 원료가 아니므로 제외
+        parsed = [item for item in parse_items(raw) if item.get('certNo')]
         new_items = [item for item in parsed if str(item.get('seq')) not in known]
         new_count = len(new_items)
         record_new('temp_approval', [{
