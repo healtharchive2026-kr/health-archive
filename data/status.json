@@ -133,5 +133,14 @@
     "newCount": 1,
     "success": true,
     "error": null
+  },
+  "consumer_reports": {
+    "lastRun": "2026-12-03 17:03:17",
+    "lastSuccess": "2026-12-03 17:03:17",
+    "timezone": "Asia/Seoul",
+    "count": 300,
+    "newCount": 8,
+    "success": true,
+    "error": null
   }
 }

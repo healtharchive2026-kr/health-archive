@@ -254,7 +254,7 @@
     "efficacy": "기억력 개선에 도움",
     "intakeBase": "",
     "approvalDate": "2026.2.9.",
-    "report": null,
+    "report": "제2026-3호.pdf",
     "id": 18,
     "dailyIntake": "600 mg/일",
     "noticeConverted": false
@@ -1038,7 +1038,7 @@
     "efficacy": "혈중 콜레스테롤 개선에 도움을 줄 수 있음",
     "intakeBase": "사탕수수왁스알코올(폴리코사놀)로서",
     "approvalDate": "25.05.12",
-    "report": null,
+    "report": "제2025-19호.pdf",
     "id": 74,
     "dailyIntake": "20mg",
     "noticeConverted": false
@@ -11904,7 +11904,7 @@
     "category": "피부 건강",
     "efficacy": "피부 보습에 도움을 줄 수 있음 - 자외선에 의한 피부손상으로부터 피부건강 유지에 도움을 줄 수 있음",
     "dailyIntake": "Lacticaseibacillus paracasei subsp. paracasei ABF21013 프로바이오틱스(ACE-01)로서 1.0 × 1010 CFU/일",
-    "report": null,
+    "report": "제2026-33호.pdf",
     "id": 851,
     "year": 2026,
     "approvalDate": "2026.10.1."
@@ -11916,7 +11916,7 @@
     "category": "잇몸 건강",
     "efficacy": "잇몸 건강에 도움을 줄 수 있음",
     "dailyIntake": "황칠나무잎추출물로서 100 mg/일",
-    "report": null,
+    "report": "제2026-32호.pdf",
     "id": 852,
     "year": 2026,
     "approvalDate": "2026.10.1."
@@ -11928,7 +11928,7 @@
     "category": "잇몸 건강",
     "efficacy": "잇몸 건강에 도움을 줄 수 있음",
     "dailyIntake": "황칠나무잎추출물로서 100 mg/일",
-    "report": null,
+    "report": "제2026-31호.pdf",
     "id": 853,
     "year": 2026,
     "approvalDate": "2026.10.1."
@@ -11940,7 +11940,7 @@
     "category": "체지방 감소",
     "efficacy": "체지방 감소에 도움을 줄 수 있음",
     "dailyIntake": "무청추출분말(RGE)로서 500 mg/일",
-    "report": null,
+    "report": "제2026-30호.pdf",
     "id": 854,
     "year": 2026,
     "approvalDate": "2026.10.1."
@@ -11952,7 +11952,7 @@
     "category": "잇몸 건강",
     "efficacy": "잇몸 건강에 도움을 줄 수 있음",
     "dailyIntake": "목련꽃봉오리추출물로서 450 mg/일",
-    "report": null,
+    "report": "제2026-29호.pdf",
     "id": 855,
     "year": 2026,
     "approvalDate": "2026.10.1."
@@ -11964,7 +11964,7 @@
     "category": "인지 개선",
     "efficacy": "노화로 인해 저하된 인지기능 개선에 도움을 줄 수 있음",
     "dailyIntake": "차즈기추출물로서 500 mg/일",
-    "report": null,
+    "report": "제2026-28호.pdf",
     "id": 856,
     "year": 2026,
     "approvalDate": "2026.10.1."

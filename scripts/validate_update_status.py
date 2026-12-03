@@ -38,6 +38,7 @@ NEWS_KEYS = (
 
 SCRIPT_STATUS_KEYS = {
     'update_ingredients.py': 'ingredients',
+    'fetch_consumer_reports.py': 'consumer_reports',
     'update_minutes.py': 'minutes',
     'update_products.py': 'products',
     'update_temp_approval.py': 'temp_approval',

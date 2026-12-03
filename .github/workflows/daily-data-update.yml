@@ -63,10 +63,14 @@ jobs:
         env:
           FOOD_SAFETY_KOREA_API_KEY: ${{ secrets.FOOD_SAFETY_KOREA_API_KEY }}
           BIZINFO_API_KEY: ${{ secrets.BIZINFO_API_KEY }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
         run: |
           set +e
           scripts=(
             scripts/update_ingredients.py
+            scripts/fetch_consumer_reports.py
             scripts/update_minutes.py
             scripts/update_products.py
             scripts/update_temp_approval.py
