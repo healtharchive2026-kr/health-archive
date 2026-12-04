@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T17:24:47+09:00",
+  "updatedAt": "2026-12-04T17:25:52+09:00",
   "records": {
     "제2026-1호": {
       "summary": "2026-1/summary.pdf",
@@ -437,6 +437,21 @@
       ],
       "status": "published",
       "legacy": true
+    },
+    "제2026-37호": {
+      "summary": "2026-37/summary.pdf",
+      "evidence": [
+        {
+          "label": "인체 1",
+          "file": "2026-37/human-1.pdf"
+        },
+        {
+          "label": "동물 1",
+          "file": "2026-37/animal-1.pdf"
+        }
+      ],
+      "status": "published",
+      "source": "claude-auto"
     }
   },
   "aliases": {
