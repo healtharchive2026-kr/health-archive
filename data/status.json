@@ -27,8 +27,8 @@
     "error": null
   },
   "news": {
-    "lastRun": "2026-12-06 16:49:28",
-    "lastSuccess": "2026-12-06 16:49:28",
+    "lastRun": "2026-12-07 02:16:12",
+    "lastSuccess": "2026-12-07 02:16:12",
     "timezone": "Asia/Seoul",
     "count": 76,
     "newCount": 0,
@@ -36,17 +36,17 @@
     "error": null
   },
   "news_mfds": {
-    "lastRun": "2026-12-06 16:49:39",
+    "lastRun": "2026-12-07 02:19:04",
     "lastSuccess": "2026-12-06 16:49:39",
     "timezone": "Asia/Seoul",
     "count": 80,
     "newCount": 0,
-    "success": true,
-    "error": null
+    "success": false,
+    "error": "update_news_mfds.py failed; the last successful dataset was preserved"
   },
   "news_nutraingredients": {
-    "lastRun": "2026-12-06 16:49:39",
-    "lastSuccess": "2026-12-06 16:49:39",
+    "lastRun": "2026-12-07 02:19:04",
+    "lastSuccess": "2026-12-07 02:19:04",
     "timezone": "Asia/Seoul",
     "count": 730,
     "newCount": 0,
@@ -54,8 +54,8 @@
     "error": null
   },
   "news_supplysidesj": {
-    "lastRun": "2026-12-06 16:49:40",
-    "lastSuccess": "2026-12-06 16:49:40",
+    "lastRun": "2026-12-07 02:19:05",
+    "lastSuccess": "2026-12-07 02:19:05",
     "timezone": "Asia/Seoul",
     "count": 189,
     "newCount": 0,
@@ -63,8 +63,8 @@
     "error": null
   },
   "news_nutritioninsight": {
-    "lastRun": "2026-12-06 16:49:41",
-    "lastSuccess": "2026-12-06 16:49:41",
+    "lastRun": "2026-12-07 02:19:07",
+    "lastSuccess": "2026-12-07 02:19:07",
     "timezone": "Asia/Seoul",
     "count": 558,
     "newCount": 0,
@@ -108,8 +108,8 @@
     "error": null
   },
   "news_kfri": {
-    "lastRun": "2026-12-06 16:49:37",
-    "lastSuccess": "2026-12-06 16:49:37",
+    "lastRun": "2026-12-07 02:16:20",
+    "lastSuccess": "2026-12-07 02:16:20",
     "timezone": "Asia/Seoul",
     "count": 96,
     "newCount": 0,
