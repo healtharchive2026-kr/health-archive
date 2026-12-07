@@ -1,1 +1,1 @@
-var NEWS_RECENT_DATA = [];
+var NEWS_RECENT_DATA = [{"title":"온라인서 파는 캡슐형 일반식품 ‘건강기능식품 아님’ 표시 추진","link":"http://www.foodnews.co.kr/news/articleView.html?idxno=121299","pubDate":"2026-12-07 10:13:23","sourceLabel":"식품저널"},{"title":"Metagen-led partnership to drive gut microbiome solutions for Southeast Asia","link":"https://www.nutraingredients.com/Article/2026/12/07/metagen-led-partnership-to-drive-gut-microbiome-solutions-for-south-east-asia/","pubDate":"2026-12-07 00:00:00","sourceLabel":"NutraIngredients"}];
