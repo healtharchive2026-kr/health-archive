@@ -14,6 +14,13 @@ var INGREDIENT_FUNCTION_SUMMARIES = {
       { label: "동물 1", file: "2026-37/animal-1.pdf" }
     ]
   },
+  "제2026-28호": {
+    summary: "2026-28/summary.pdf",
+    evidence: [
+      { label: "인체 1", file: "2026-28/human-1.pdf" },
+      { label: "세포·동물 1", file: "2026-28/cell-animal-1.pdf" }
+    ]
+  },
   "제2026-26호": {
     summary: "2026-26/summary.pdf",
     evidence: [
