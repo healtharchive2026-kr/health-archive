@@ -591,6 +591,9 @@ body:has(#home.active){background:#f5f2eb;}
 .home-social-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:2px;}
 .home-social-link{display:flex;min-width:0;align-items:center;gap:10px;padding:12px 11px;border:1px solid #c4c9c2;background:rgba(255,254,250,.72);color:#14312a;text-decoration:none;transition:border-color .14s,background .14s;}
 .home-social-link:hover{border-color:#711f2b;background:#fffefa;}
+.home-social-lab{grid-column:1/-1;border-color:#9fb8aa;background:#edf5f0;}
+.home-social-lab:hover{border-color:#256f5b;background:#f6fbf8;}
+.home-social-lab .home-social-logo{background:#d6e8dc;}
 .home-social-logo{display:grid;flex:0 0 32px;width:32px;height:32px;place-items:center;border-radius:50%;}
 .home-social-logo img{display:block;width:16px;height:16px;}
 .home-social-instagram .home-social-logo{background:#711f2b;}
