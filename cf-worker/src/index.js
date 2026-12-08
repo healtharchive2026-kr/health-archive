@@ -331,7 +331,7 @@ async function handleAccessExchange(request, env, url) {
       }
       const ticketPayload = bytesToBase64Url(new TextEncoder().encode(JSON.stringify({
         email: identity.email,
-        exp: Math.floor(Date.now() / 1000) + 120,
+        exp: Math.floor(Date.now() / 1000) + 600,
         nonce: randomToken(),
       })));
       const ticket = `${ticketPayload}.${await hmac(env.LAB_AUTH_SECRET, ticketPayload)}`;
