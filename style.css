@@ -3825,6 +3825,8 @@ body:has(#intro.active){background:#f7f8f7;}
 .pc-public-home .pc-cinema-enter button{min-height:50px;margin-top:30px;padding:0 23px;border-radius:100px;background:var(--public-green);font-size:13px;transition:background .45s cubic-bezier(.22,.61,.36,1),transform .45s cubic-bezier(.22,.61,.36,1);}
 .pc-public-home .pc-cinema-enter button:hover{background:var(--public-green-hover);transform:translateY(-2px);}
 .pc-public-home .pc-cinema-enter .pc-cinema-enter-limit{margin-top:12px;color:var(--public-muted);font-size:12px;font-weight:500;}
+.pc-lab-bridge{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(360px,.9fr);gap:80px;align-items:center;margin:0;padding:112px max(32px,calc((100vw - 1240px)/2));background:linear-gradient(135deg,#0e2119 0%,#173c2d 56%,#1f5942 100%);color:#fff;overflow:hidden;}
+.pc-lab-bridge-copy>span{display:block;margin-bottom:20px;color:#a9d3bc;font-family:var(--mono);font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;}.pc-lab-bridge h2{margin:0;font-size:clamp(34px,4.5vw,60px);font-weight:300;line-height:1.12;letter-spacing:0;}.pc-lab-bridge h2 strong{font-weight:650}.pc-lab-bridge p{max-width:650px;margin:25px 0 0;color:rgba(255,255,255,.72);font-size:16px;line-height:1.8;word-break:keep-all}.pc-lab-bridge-actions{display:flex;align-items:center;gap:22px;margin-top:34px}.pc-lab-bridge-actions a{color:#dcece3;font-size:13px;font-weight:750}.pc-lab-bridge-actions a:hover{text-decoration:none}.pc-lab-bridge-actions .pc-lab-bridge-primary{display:inline-flex;align-items:center;gap:12px;padding:15px 22px;border-radius:100px;background:#fff;color:#153a2b}.pc-lab-bridge-primary i{font-size:16px;font-style:normal}.pc-lab-bridge-flow{border-top:1px solid rgba(255,255,255,.22)}.pc-lab-bridge-flow div{display:grid;grid-template-columns:46px 1fr;column-gap:16px;padding:24px 4px;border-bottom:1px solid rgba(255,255,255,.18)}.pc-lab-bridge-flow em{grid-row:1/3;color:#8ebaa2;font-family:var(--mono);font-size:11px;font-style:normal}.pc-lab-bridge-flow strong{font-size:18px}.pc-lab-bridge-flow small{margin-top:5px;color:rgba(255,255,255,.62);font-size:13px}
 .pc-public-footer{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:32px;padding:40px max(32px,calc((100vw - 1240px)/2));background:#0a110f;color:rgba(255,255,255,.55);}
 .pc-public-footer-brand{display:flex;align-items:center;gap:8px;color:#fff!important;font-size:18px;text-decoration:none;}.pc-public-footer-brand img{width:25px;height:25px;object-fit:contain;}.pc-public-footer-brand b{font-weight:350;}
 .pc-public-footer nav{display:flex;align-items:center;justify-content:center;gap:20px;}.pc-public-footer nav a{color:rgba(255,255,255,.68);font-size:12px;text-decoration:none;}.pc-public-footer nav a:hover{color:#fff;}
@@ -3833,6 +3835,7 @@ body:has(#intro.active){background:#f7f8f7;}
 .cinema-motion [data-cinema-scene].is-visible{opacity:1;transform:translateY(0);}
 @media(max-width:1024px){
   .pc-public-home .pc-cinema-preview-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .pc-lab-bridge{grid-template-columns:1fr;gap:52px;padding:88px 28px}
   .pc-public-footer{grid-template-columns:1fr;text-align:center;}.pc-public-footer-brand,.pc-public-footer nav{justify-content:center;}
 }
 @media(max-width:768px){
@@ -3849,6 +3852,7 @@ body:has(#intro.active){background:#f7f8f7;}
   .pc-cinema-opening-actions{align-items:stretch;flex-direction:column;width:min(100%,260px);}.pc-public-button{width:100%;}.pc-public-home .pc-cinema-scroll{display:none;}
   .pc-public-home .pc-cinema-preview-grid{grid-template-columns:1fr;}.pc-public-home .pc-cinema-preview-grid article{min-height:auto;}
   .pc-public-home .pc-cinema-enter{min-height:390px;padding:86px 24px;}.pc-public-footer p{white-space:normal;}
+  .pc-lab-bridge{gap:42px;padding:78px 24px}.pc-lab-bridge h2{font-size:38px}.pc-lab-bridge p{font-size:14px}.pc-lab-bridge-actions{align-items:flex-start;flex-direction:column;gap:18px}
 }
 @media(prefers-reduced-motion:reduce){
   .pc-public-home *,.pc-public-home *::before,.pc-public-home *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important;}

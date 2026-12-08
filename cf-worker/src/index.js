@@ -3,7 +3,9 @@ const ALLOWED_ORIGINS = new Set([
   'https://healtharchive.kr',
   'https://m.healtharchive.kr',
   'https://healtharchive2026-kr.github.io',
+  'https://ingredient-research-lab.healtharchive2026.workers.dev',
 ]);
+const BIOLAB_ORIGIN = 'https://ingredient-research-lab.healtharchive2026.workers.dev';
 
 function corsHeaders(origin) {
   const allow = ALLOWED_ORIGINS.has(origin) ? origin : 'https://www.healtharchive.kr';
@@ -322,6 +324,21 @@ async function handleAccessExchange(request, env, url) {
   if (!env.AUTH_SECRET) return new Response('인증 서비스가 준비되지 않았습니다.', { status: 503 });
   try {
     const identity = await verifyAccessIdentity(request, env);
+    const returnTarget = new URL(safeAuthReturn(url));
+    if (returnTarget.origin === BIOLAB_ORIGIN) {
+      if (identity.email !== ADMIN_EMAIL || !env.LAB_AUTH_SECRET) {
+        throw new Error('바이오랩 관리자 계정이 아닙니다.');
+      }
+      const ticketPayload = bytesToBase64Url(new TextEncoder().encode(JSON.stringify({
+        email: identity.email,
+        exp: Math.floor(Date.now() / 1000) + 120,
+        nonce: randomToken(),
+      })));
+      const ticket = `${ticketPayload}.${await hmac(env.LAB_AUTH_SECRET, ticketPayload)}`;
+      const callback = new URL('/auth/callback', BIOLAB_ORIGIN);
+      callback.searchParams.set('ticket', ticket);
+      return Response.redirect(callback.toString(), 302);
+    }
     const userKey = await hmac(env.AUTH_SECRET, `user:${identity.email}`);
     if (identity.email !== ADMIN_EMAIL) {
       const control = await env.DB.prepare(
