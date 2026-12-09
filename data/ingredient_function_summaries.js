@@ -115,6 +115,13 @@ var INGREDIENT_FUNCTION_SUMMARIES = {
       { label: "동물 1", file: "2025-67/animal-1.pdf" }
     ]
   },
+  "제2025-65호": {
+    summary: "2025-65/summary.pdf",
+    evidence: [
+      { label: "인체 1", file: "2025-65/human-1.pdf" },
+      { label: "동물 1", file: "2025-65/animal-1.pdf" }
+    ]
+  },
   "제2025-60호": {
     summary: "2025-60/summary.pdf",
     evidence: [
