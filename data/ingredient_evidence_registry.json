@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T08:35:52+09:00",
+  "updatedAt": "2026-12-16T08:36:36+09:00",
   "records": {
     "제2026-1호": {
       "summary": "2026-1/summary.pdf",
@@ -587,6 +587,21 @@
         {
           "label": "동물 1",
           "file": "2025-11/animal-1.pdf"
+        }
+      ],
+      "status": "published",
+      "source": "claude-auto"
+    },
+    "제2025-10호": {
+      "summary": "2025-10/summary.pdf",
+      "evidence": [
+        {
+          "label": "인체 1",
+          "file": "2025-10/human-1.pdf"
+        },
+        {
+          "label": "동물 1",
+          "file": "2025-10/animal-1.pdf"
         }
       ],
       "status": "published",
