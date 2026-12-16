@@ -27,47 +27,47 @@
     "error": null
   },
   "news": {
-    "lastRun": "2026-12-16 20:48:39",
-    "lastSuccess": "2026-12-16 20:48:39",
+    "lastRun": "2026-12-16 20:56:08",
+    "lastSuccess": "2026-12-16 20:56:08",
     "timezone": "Asia/Seoul",
     "count": 85,
-    "newCount": 1,
+    "newCount": 0,
     "success": true,
     "error": null
   },
   "news_mfds": {
-    "lastRun": "2026-12-16 20:51:33",
-    "lastSuccess": "2026-12-16 12:59:46",
+    "lastRun": "2026-12-16 20:56:17",
+    "lastSuccess": "2026-12-16 20:56:17",
     "timezone": "Asia/Seoul",
     "count": 86,
     "newCount": 0,
-    "success": false,
-    "error": "update_news_mfds.py failed; the last successful dataset was preserved"
+    "success": true,
+    "error": null
   },
   "news_nutraingredients": {
-    "lastRun": "2026-12-16 20:51:35",
-    "lastSuccess": "2026-12-16 20:51:35",
+    "lastRun": "2026-12-16 20:56:19",
+    "lastSuccess": "2026-12-16 20:56:19",
     "timezone": "Asia/Seoul",
     "count": 784,
-    "newCount": 4,
+    "newCount": 0,
     "success": true,
     "error": null
   },
   "news_supplysidesj": {
-    "lastRun": "2026-12-16 20:51:36",
-    "lastSuccess": "2026-12-16 20:51:36",
+    "lastRun": "2026-12-16 20:56:19",
+    "lastSuccess": "2026-12-16 20:56:19",
     "timezone": "Asia/Seoul",
     "count": 198,
-    "newCount": 1,
+    "newCount": 0,
     "success": true,
     "error": null
   },
   "news_nutritioninsight": {
-    "lastRun": "2026-12-16 20:51:38",
-    "lastSuccess": "2026-12-16 20:51:38",
+    "lastRun": "2026-12-16 20:56:21",
+    "lastSuccess": "2026-12-16 20:56:21",
     "timezone": "Asia/Seoul",
     "count": 593,
-    "newCount": 3,
+    "newCount": 0,
     "success": true,
     "error": null
   },
@@ -108,8 +108,8 @@
     "error": null
   },
   "news_kfri": {
-    "lastRun": "2026-12-16 20:48:49",
-    "lastSuccess": "2026-12-16 20:48:49",
+    "lastRun": "2026-12-16 20:56:15",
+    "lastSuccess": "2026-12-16 20:56:15",
     "timezone": "Asia/Seoul",
     "count": 96,
     "newCount": 0,
