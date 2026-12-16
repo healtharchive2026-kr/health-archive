@@ -1,34 +1,34 @@
 {
   "ingredients": {
-    "lastRun": "2026-12-16 20:46:28",
-    "lastSuccess": "2026-12-16 12:57:41",
+    "lastRun": "2026-12-17 04:08:59",
+    "lastSuccess": "2026-12-17 04:08:59",
     "timezone": "Asia/Seoul",
     "count": 864,
-    "newCount": 0,
-    "success": false,
-    "error": "update_ingredients.py failed; the last successful dataset was preserved"
-  },
-  "minutes": {
-    "lastRun": "2026-12-16 20:47:05",
-    "lastSuccess": "2026-12-16 12:58:29",
-    "timezone": "Asia/Seoul",
-    "count": 40,
-    "newCount": 0,
-    "success": false,
-    "error": "update_minutes.py failed; the last successful dataset was preserved"
-  },
-  "products": {
-    "lastRun": "2026-12-16 20:47:25",
-    "lastSuccess": "2026-12-16 20:47:25",
-    "timezone": "Asia/Seoul",
-    "count": 3396,
     "newCount": 0,
     "success": true,
     "error": null
   },
+  "minutes": {
+    "lastRun": "2026-12-17 04:09:45",
+    "lastSuccess": "2026-12-17 04:09:45",
+    "timezone": "Asia/Seoul",
+    "count": 40,
+    "newCount": 0,
+    "success": true,
+    "error": null
+  },
+  "products": {
+    "lastRun": "2026-12-17 04:10:51",
+    "lastSuccess": "2026-12-17 04:10:51",
+    "timezone": "Asia/Seoul",
+    "count": 3412,
+    "newCount": 16,
+    "success": true,
+    "error": null
+  },
   "news": {
-    "lastRun": "2026-12-16 20:56:08",
-    "lastSuccess": "2026-12-16 20:56:08",
+    "lastRun": "2026-12-17 04:11:03",
+    "lastSuccess": "2026-12-17 04:11:03",
     "timezone": "Asia/Seoul",
     "count": 85,
     "newCount": 0,
@@ -36,8 +36,8 @@
     "error": null
   },
   "news_mfds": {
-    "lastRun": "2026-12-16 20:56:17",
-    "lastSuccess": "2026-12-16 20:56:17",
+    "lastRun": "2026-12-17 04:11:12",
+    "lastSuccess": "2026-12-17 04:11:12",
     "timezone": "Asia/Seoul",
     "count": 86,
     "newCount": 0,
@@ -45,17 +45,17 @@
     "error": null
   },
   "news_nutraingredients": {
-    "lastRun": "2026-12-16 20:56:19",
-    "lastSuccess": "2026-12-16 20:56:19",
+    "lastRun": "2026-12-17 04:11:15",
+    "lastSuccess": "2026-12-17 04:11:15",
     "timezone": "Asia/Seoul",
-    "count": 784,
-    "newCount": 0,
+    "count": 787,
+    "newCount": 3,
     "success": true,
     "error": null
   },
   "news_supplysidesj": {
-    "lastRun": "2026-12-16 20:56:19",
-    "lastSuccess": "2026-12-16 20:56:19",
+    "lastRun": "2026-12-17 04:11:17",
+    "lastSuccess": "2026-12-17 04:11:17",
     "timezone": "Asia/Seoul",
     "count": 198,
     "newCount": 0,
@@ -63,8 +63,8 @@
     "error": null
   },
   "news_nutritioninsight": {
-    "lastRun": "2026-12-16 20:56:21",
-    "lastSuccess": "2026-12-16 20:56:21",
+    "lastRun": "2026-12-17 04:11:18",
+    "lastSuccess": "2026-12-17 04:11:18",
     "timezone": "Asia/Seoul",
     "count": 593,
     "newCount": 0,
@@ -72,35 +72,35 @@
     "error": null
   },
   "temp_approval": {
-    "lastRun": "2026-12-16 20:47:47",
-    "lastSuccess": "2026-12-16 12:59:29",
+    "lastRun": "2026-12-17 04:10:55",
+    "lastSuccess": "2026-12-17 04:10:55",
     "timezone": "Asia/Seoul",
     "count": 36,
     "newCount": 0,
-    "success": false,
-    "error": "update_temp_approval.py failed; the last successful dataset was preserved"
+    "success": true,
+    "error": null
   },
   "news_sciencedaily": {
-    "lastRun": "2026-12-16 20:51:40",
-    "lastSuccess": "2026-12-16 20:51:40",
+    "lastRun": "2026-12-17 04:11:21",
+    "lastSuccess": "2026-12-17 04:11:21",
     "timezone": "Asia/Seoul",
-    "count": 232,
-    "newCount": 1,
+    "count": 235,
+    "newCount": 3,
     "success": true,
     "error": null
   },
   "news_yakup": {
-    "lastRun": "2026-12-16 20:51:44",
-    "lastSuccess": "2026-12-16 20:51:44",
+    "lastRun": "2026-12-17 04:11:23",
+    "lastSuccess": "2026-12-17 04:11:23",
     "timezone": "Asia/Seoul",
     "count": 289,
-    "newCount": 1,
+    "newCount": 0,
     "success": true,
     "error": null
   },
   "papers": {
-    "lastRun": "2026-12-16 20:52:01",
-    "lastSuccess": "2026-12-16 20:52:01",
+    "lastRun": "2026-12-17 04:11:25",
+    "lastSuccess": "2026-12-17 04:11:25",
     "timezone": "Asia/Seoul",
     "count": 0,
     "newCount": 0,
@@ -108,8 +108,8 @@
     "error": null
   },
   "news_kfri": {
-    "lastRun": "2026-12-16 20:56:15",
-    "lastSuccess": "2026-12-16 20:56:15",
+    "lastRun": "2026-12-17 04:11:10",
+    "lastSuccess": "2026-12-17 04:11:10",
     "timezone": "Asia/Seoul",
     "count": 96,
     "newCount": 0,
@@ -117,26 +117,26 @@
     "error": null
   },
   "blocked": {
-    "lastRun": "2026-12-16 20:48:07",
-    "lastSuccess": "2026-12-16 12:59:33",
+    "lastRun": "2026-12-17 04:10:59",
+    "lastSuccess": "2026-12-17 04:10:59",
     "timezone": "Asia/Seoul",
     "count": 318,
     "newCount": 0,
-    "success": false,
-    "error": "update_blocked_ingredients.py failed; the last successful dataset was preserved"
+    "success": true,
+    "error": null
   },
   "gmo": {
-    "lastRun": "2026-12-16 20:48:37",
-    "lastSuccess": "2026-12-16 12:59:36",
+    "lastRun": "2026-12-17 04:11:02",
+    "lastSuccess": "2026-12-17 04:11:02",
     "timezone": "Asia/Seoul",
     "count": 73,
     "newCount": 0,
-    "success": false,
-    "error": "update_gmo_reviews.py failed; the last successful dataset was preserved"
+    "success": true,
+    "error": null
   },
   "consumer_reports": {
-    "lastRun": "2026-12-16 12:58:27",
-    "lastSuccess": "2026-12-16 12:58:27",
+    "lastRun": "2026-12-17 04:09:42",
+    "lastSuccess": "2026-12-17 04:09:42",
     "timezone": "Asia/Seoul",
     "count": 300,
     "newCount": 0,
