@@ -250,6 +250,15 @@ var INGREDIENT_FUNCTION_SUMMARIES = {
       { label: "세포·동물 1", file: "2025-5/cell-animal-1.pdf" }
     ]
   },
+  "제2024-27호": {
+    summary: "2024-27/summary.pdf",
+    evidence: [
+      { label: "인체 1", file: "2024-27/human-1.pdf" },
+      { label: "인체 2", file: "2024-27/human-2.pdf" },
+      { label: "세포·동물 1", file: "2024-27/cell-animal-1.pdf" },
+      { label: "동물 1", file: "2024-27/animal-1.pdf" }
+    ]
+  },
   "제2024-26호": {
     summary: "2024-26/summary.pdf",
     evidence: [

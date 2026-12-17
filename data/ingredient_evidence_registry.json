@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T13:52:03+09:00",
+  "updatedAt": "2026-12-17T13:53:58+09:00",
   "records": {
     "제2026-1호": {
       "summary": "2026-1/summary.pdf",
@@ -621,6 +621,29 @@
         {
           "label": "동물 1",
           "file": "2024-26/animal-1.pdf"
+        }
+      ],
+      "status": "published",
+      "source": "claude-auto"
+    },
+    "제2024-27호": {
+      "summary": "2024-27/summary.pdf",
+      "evidence": [
+        {
+          "label": "인체 1",
+          "file": "2024-27/human-1.pdf"
+        },
+        {
+          "label": "인체 2",
+          "file": "2024-27/human-2.pdf"
+        },
+        {
+          "label": "세포·동물 1",
+          "file": "2024-27/cell-animal-1.pdf"
+        },
+        {
+          "label": "동물 1",
+          "file": "2024-27/animal-1.pdf"
         }
       ],
       "status": "published",
