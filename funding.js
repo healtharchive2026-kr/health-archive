@@ -223,6 +223,12 @@
       return;
     }
     list.innerHTML = items.length ? items.map(card).join('') : '<div class="funding-empty"><strong>조건에 맞는 과제가 없습니다.</strong><span>검색어나 필터를 조정해 주세요.</span></div>';
+    const preview = state.data.preview;
+    if (preview) {
+      if (count) count.textContent += ` · 미리보기 (전체 ${preview.total.toLocaleString('ko-KR')}건 중 ${preview.shown.toLocaleString('ko-KR')}건)`;
+      list.insertAdjacentHTML('beforeend', `<div class="funding-empty"><strong>나머지 ${(preview.total - preview.shown).toLocaleString('ko-KR')}건은 회원 전용입니다.</strong><span>로그인하면 전체 국책과제 공고를 볼 수 있습니다.</span><button type="button" class="user-login-trigger" data-funding-login>사용자 로그인 · 이메일 가입</button></div>`);
+      list.querySelector('[data-funding-login]').addEventListener('click', () => document.getElementById('user-login-trigger')?.click());
+    }
   }
 
   function detailRow(label, value) {
@@ -273,7 +279,7 @@
     if (list) list.setAttribute('aria-busy', 'true');
     try {
       const data = await loadProtectedData(DATA_KEY, force);
-      state.data = { items: arr(data.items), sources: arr(data.sources), lastSuccessfulSync: data.lastSuccessfulSync || null };
+      state.data = { items: arr(data.items), sources: arr(data.sources), lastSuccessfulSync: data.lastSuccessfulSync || null, preview: data.preview || null };
       populateAgencies();
       const sync = state.data.lastSuccessfulSync ? new Date(state.data.lastSuccessfulSync) : null;
       if (label) label.textContent = sync && !Number.isNaN(sync.getTime()) ? `마지막 수집 ${sync.toLocaleString('ko-KR')}` : '아직 자동수집 이력이 없습니다.';
@@ -344,24 +350,16 @@
   }
 
   window.initFundingTracker = async function initFundingTracker() {
-    if (!(await protectedAuthStatus())) {
-      const label = document.getElementById('funding-sync-label');
-      const count = document.getElementById('funding-result-count');
-      const list = document.getElementById('funding-list');
-      if (label) label.textContent = '회원 전용 자료입니다.';
-      if (count) count.textContent = '로그인하면 국책과제 공고를 볼 수 있습니다.';
-      if (list) {
-        list.innerHTML = '<button type="button" class="user-login-trigger" data-funding-login>사용자 로그인 · 이메일 가입</button>';
-        list.querySelector('[data-funding-login]').addEventListener('click', () => document.getElementById('user-login-trigger')?.click());
-      }
-      return;
-    }
+    // 비로그인도 미리보기(5건 중 1건)를 받는다. 로그인 상태가 바뀌면 캐시를 버리고 다시 받는다.
+    const authed = Boolean(await protectedAuthStatus());
+    const force = state.authed !== undefined && state.authed !== authed;
+    state.authed = authed;
     if (!state.initialized) {
       state.initialized = true;
       readFiltersFromUrl();
       bind();
       setLevelUi();
     }
-    await load(false);
+    await load(force);
   };
 })();

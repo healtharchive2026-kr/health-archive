@@ -19,7 +19,7 @@ if ($LASTEXITCODE -ne 0) {
 
 Push-Location $root
 try {
-    & $npm exec -- wrangler r2 object put healtharchive-assets/protected/funding-opportunities.json --file $dataFile --remote
+    & $npm exec -- wrangler r2 object put healtharchive-protected/protected/funding-opportunities.json --file $dataFile --remote
     if ($LASTEXITCODE -ne 0) {
         throw "Funding upload failed with exit code $LASTEXITCODE."
     }

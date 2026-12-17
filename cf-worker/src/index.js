@@ -99,6 +99,9 @@ const ASSISTANT_WINDOW_SECONDS = 24 * 60 * 60;
 const AUTH_COOKIE = 'ha_protected_session';
 const PROTECTED_DATA_KEYS = new Set(['radar-log', 'demand-trends', 'overseas-regulatory', 'funding-opportunities']);
 const PUBLIC_DATA_KEYS = new Set(['demand-trends', 'overseas-regulatory']);
+// 비로그인 미리보기: 5건 중 1건만 공개, 나머지는 회원 전용
+const PREVIEW_DATA_KEYS = new Set(['funding-opportunities']);
+const PREVIEW_EVERY = 5;
 const ADMIN_PROTECTED_DATA_KEYS = new Set();
 const ACCESS_LOGIN_PATH = '/auth/access/exchange';
 const USAGE_EVENTS = new Set(['tab_view', 'protected_login', 'assistant_search']);
@@ -832,14 +835,22 @@ async function handleProtectedData(request, env, url, origin) {
   const key = match[1];
   if (!PROTECTED_DATA_KEYS.has(key)) return authJson({ error: 'Not found' }, 404, origin);
   const session = await readAuthorizedSession(request, env);
-  if (!PUBLIC_DATA_KEYS.has(key) && !session) {
+  if (!PUBLIC_DATA_KEYS.has(key) && !PREVIEW_DATA_KEYS.has(key) && !session) {
     return authJson({ error: '인증이 필요합니다.' }, 401, origin);
   }
   if (ADMIN_PROTECTED_DATA_KEYS.has(key) && !session?.admin) {
     return authJson({ error: '이 자료를 볼 권한이 없습니다.' }, 403, origin);
   }
-  const object = await env.PRIVATE_DATA.get(`protected/${key}.json`);
+  const object = await env.PROTECTED_DATA.get(`protected/${key}.json`);
   if (!object) return authJson({ error: '보호 자료를 찾을 수 없습니다.' }, 404, origin);
+  if (!session && PREVIEW_DATA_KEYS.has(key)) {
+    const data = await object.json();
+    const all = Array.isArray(data.items) ? data.items : [];
+    const items = all.filter((_, index) => index % PREVIEW_EVERY === 0);
+    return new Response(JSON.stringify({ ...data, items, preview: { shown: items.length, total: all.length } }), {
+      headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'private, no-store', ...corsHeaders(origin) },
+    });
+  }
   return new Response(object.body, {
     headers: {
       'Content-Type': 'application/json; charset=utf-8',
@@ -1121,7 +1132,7 @@ async function handleProtectedUpdate(request, env, url, origin) {
     return authJson({ error: 'Unauthorized' }, 401, origin);
   }
   if (request.method === 'GET') {
-    const object = await env.PRIVATE_DATA.get(`protected/${key}.json`);
+    const object = await env.PROTECTED_DATA.get(`protected/${key}.json`);
     if (!object) return authJson({ error: 'Not found' }, 404, origin);
     return new Response(object.body, {
       headers: {
@@ -1137,7 +1148,7 @@ async function handleProtectedUpdate(request, env, url, origin) {
     return authJson({ error: '유효한 JSON이 아닙니다.' }, 400, origin);
   }
   if (payload.length > 8 * 1024 * 1024) return authJson({ error: '자료가 너무 큽니다.' }, 413, origin);
-  await env.PRIVATE_DATA.put(`protected/${key}.json`, payload, {
+  await env.PROTECTED_DATA.put(`protected/${key}.json`, payload, {
     httpMetadata: { contentType: 'application/json; charset=utf-8' },
   });
   return authJson({ ok: true }, 200, origin);
