@@ -273,6 +273,13 @@ var INGREDIENT_FUNCTION_SUMMARIES = {
       { label: "인체 1", file: "2024-18/human-1.pdf" },
       { label: "동물 1", file: "2024-18/animal-1.pdf" }
     ]
+  },
+  "제2024-12호": {
+    summary: "2024-12/summary.pdf",
+    evidence: [
+      { label: "인체 1", file: "2024-12/human-1.pdf" },
+      { label: "동물 1", file: "2024-12/animal-1.pdf" }
+    ]
   }
 };
 INGREDIENT_FUNCTION_SUMMARIES["제2026-14호"] = INGREDIENT_FUNCTION_SUMMARIES["제2026-13호"];
