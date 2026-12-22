@@ -1,7 +1,7 @@
 {
   "ingredients": {
-    "lastRun": "2026-12-22 03:14:19",
-    "lastSuccess": "2026-12-22 03:14:19",
+    "lastRun": "2026-12-22 15:47:57",
+    "lastSuccess": "2026-12-22 15:47:57",
     "timezone": "Asia/Seoul",
     "count": 864,
     "newCount": 0,
@@ -9,8 +9,8 @@
     "error": null
   },
   "minutes": {
-    "lastRun": "2026-12-22 03:15:09",
-    "lastSuccess": "2026-12-22 03:15:09",
+    "lastRun": "2026-12-22 15:48:53",
+    "lastSuccess": "2026-12-22 15:48:53",
     "timezone": "Asia/Seoul",
     "count": 40,
     "newCount": 0,
@@ -18,17 +18,17 @@
     "error": null
   },
   "products": {
-    "lastRun": "2026-12-22 03:16:18",
-    "lastSuccess": "2026-12-22 03:16:18",
+    "lastRun": "2026-12-22 15:49:52",
+    "lastSuccess": "2026-12-22 15:49:52",
     "timezone": "Asia/Seoul",
-    "count": 3480,
-    "newCount": 18,
+    "count": 3487,
+    "newCount": 7,
     "success": true,
     "error": null
   },
   "news": {
-    "lastRun": "2026-12-22 03:16:31",
-    "lastSuccess": "2026-12-22 03:16:31",
+    "lastRun": "2026-12-22 15:50:10",
+    "lastSuccess": "2026-12-22 15:50:10",
     "timezone": "Asia/Seoul",
     "count": 87,
     "newCount": 0,
@@ -36,35 +36,35 @@
     "error": null
   },
   "news_mfds": {
-    "lastRun": "2026-12-22 03:16:40",
-    "lastSuccess": "2026-12-22 03:16:40",
+    "lastRun": "2026-12-22 15:50:22",
+    "lastSuccess": "2026-12-22 15:50:22",
     "timezone": "Asia/Seoul",
-    "count": 88,
-    "newCount": 0,
+    "count": 89,
+    "newCount": 1,
     "success": true,
     "error": null
   },
   "news_nutraingredients": {
-    "lastRun": "2026-12-22 03:16:41",
-    "lastSuccess": "2026-12-22 03:16:41",
+    "lastRun": "2026-12-22 15:50:24",
+    "lastSuccess": "2026-12-22 15:50:24",
     "timezone": "Asia/Seoul",
-    "count": 808,
-    "newCount": 0,
+    "count": 809,
+    "newCount": 1,
     "success": true,
     "error": null
   },
   "news_supplysidesj": {
-    "lastRun": "2026-12-22 03:16:42",
-    "lastSuccess": "2026-12-22 03:16:42",
+    "lastRun": "2026-12-22 15:50:26",
+    "lastSuccess": "2026-12-22 15:50:26",
     "timezone": "Asia/Seoul",
-    "count": 200,
-    "newCount": 0,
+    "count": 201,
+    "newCount": 1,
     "success": true,
     "error": null
   },
   "news_nutritioninsight": {
-    "lastRun": "2026-12-22 03:16:43",
-    "lastSuccess": "2026-12-22 03:16:43",
+    "lastRun": "2026-12-22 15:50:27",
+    "lastSuccess": "2026-12-22 15:50:27",
     "timezone": "Asia/Seoul",
     "count": 606,
     "newCount": 0,
@@ -72,8 +72,8 @@
     "error": null
   },
   "temp_approval": {
-    "lastRun": "2026-12-22 03:16:23",
-    "lastSuccess": "2026-12-22 03:16:23",
+    "lastRun": "2026-12-22 15:49:58",
+    "lastSuccess": "2026-12-22 15:49:58",
     "timezone": "Asia/Seoul",
     "count": 36,
     "newCount": 0,
@@ -81,26 +81,26 @@
     "error": null
   },
   "news_sciencedaily": {
-    "lastRun": "2026-12-22 03:16:46",
-    "lastSuccess": "2026-12-22 03:16:46",
+    "lastRun": "2026-12-22 15:50:27",
+    "lastSuccess": "2026-12-22 15:50:27",
     "timezone": "Asia/Seoul",
     "count": 243,
-    "newCount": 4,
+    "newCount": 0,
     "success": true,
     "error": null
   },
   "news_yakup": {
-    "lastRun": "2026-12-22 03:16:51",
-    "lastSuccess": "2026-12-22 03:16:51",
+    "lastRun": "2026-12-22 15:50:31",
+    "lastSuccess": "2026-12-22 15:50:31",
     "timezone": "Asia/Seoul",
-    "count": 296,
+    "count": 297,
     "newCount": 1,
     "success": true,
     "error": null
   },
   "papers": {
-    "lastRun": "2026-12-22 03:17:22",
-    "lastSuccess": "2026-12-22 03:17:22",
+    "lastRun": "2026-12-22 15:50:36",
+    "lastSuccess": "2026-12-22 15:50:36",
     "timezone": "Asia/Seoul",
     "count": 0,
     "newCount": 0,
@@ -108,8 +108,8 @@
     "error": null
   },
   "news_kfri": {
-    "lastRun": "2026-12-22 03:16:39",
-    "lastSuccess": "2026-12-22 03:16:39",
+    "lastRun": "2026-12-22 15:50:20",
+    "lastSuccess": "2026-12-22 15:50:20",
     "timezone": "Asia/Seoul",
     "count": 97,
     "newCount": 0,
@@ -117,8 +117,8 @@
     "error": null
   },
   "blocked": {
-    "lastRun": "2026-12-22 03:16:27",
-    "lastSuccess": "2026-12-22 03:16:27",
+    "lastRun": "2026-12-22 15:50:04",
+    "lastSuccess": "2026-12-22 15:50:04",
     "timezone": "Asia/Seoul",
     "count": 318,
     "newCount": 0,
@@ -126,8 +126,8 @@
     "error": null
   },
   "gmo": {
-    "lastRun": "2026-12-22 03:16:30",
-    "lastSuccess": "2026-12-22 03:16:30",
+    "lastRun": "2026-12-22 15:50:08",
+    "lastSuccess": "2026-12-22 15:50:08",
     "timezone": "Asia/Seoul",
     "count": 73,
     "newCount": 0,
@@ -135,8 +135,8 @@
     "error": null
   },
   "consumer_reports": {
-    "lastRun": "2026-12-22 03:15:07",
-    "lastSuccess": "2026-12-22 03:15:07",
+    "lastRun": "2026-12-22 15:48:50",
+    "lastSuccess": "2026-12-22 15:48:50",
     "timezone": "Asia/Seoul",
     "count": 300,
     "newCount": 0,
