@@ -27,35 +27,35 @@
     "error": null
   },
   "news": {
-    "lastRun": "2026-12-23 15:10:27",
-    "lastSuccess": "2026-12-23 15:10:27",
+    "lastRun": "2026-12-23 15:16:22",
+    "lastSuccess": "2026-12-23 15:16:22",
     "timezone": "Asia/Seoul",
     "count": 88,
-    "newCount": 1,
-    "success": true,
-    "error": null
-  },
-  "news_mfds": {
-    "lastRun": "2026-12-23 15:10:37",
-    "lastSuccess": "2026-12-23 15:10:37",
-    "timezone": "Asia/Seoul",
-    "count": 89,
     "newCount": 0,
     "success": true,
     "error": null
   },
+  "news_mfds": {
+    "lastRun": "2026-12-23 15:19:13",
+    "lastSuccess": "2026-12-23 15:10:37",
+    "timezone": "Asia/Seoul",
+    "count": 89,
+    "newCount": 0,
+    "success": false,
+    "error": "update_news_mfds.py failed; the last successful dataset was preserved"
+  },
   "news_nutraingredients": {
-    "lastRun": "2026-12-23 15:10:38",
-    "lastSuccess": "2026-12-23 15:10:38",
+    "lastRun": "2026-12-23 15:19:13",
+    "lastSuccess": "2026-12-23 15:19:13",
     "timezone": "Asia/Seoul",
     "count": 817,
-    "newCount": 1,
+    "newCount": 0,
     "success": true,
     "error": null
   },
   "news_supplysidesj": {
-    "lastRun": "2026-12-23 15:10:39",
-    "lastSuccess": "2026-12-23 15:10:39",
+    "lastRun": "2026-12-23 15:19:14",
+    "lastSuccess": "2026-12-23 15:19:14",
     "timezone": "Asia/Seoul",
     "count": 201,
     "newCount": 0,
@@ -63,11 +63,11 @@
     "error": null
   },
   "news_nutritioninsight": {
-    "lastRun": "2026-12-23 15:10:41",
-    "lastSuccess": "2026-12-23 15:10:41",
+    "lastRun": "2026-12-23 15:19:15",
+    "lastSuccess": "2026-12-23 15:19:15",
     "timezone": "Asia/Seoul",
     "count": 611,
-    "newCount": 1,
+    "newCount": 0,
     "success": true,
     "error": null
   },
@@ -108,8 +108,8 @@
     "error": null
   },
   "news_kfri": {
-    "lastRun": "2026-12-23 15:10:35",
-    "lastSuccess": "2026-12-23 15:10:35",
+    "lastRun": "2026-12-23 15:16:30",
+    "lastSuccess": "2026-12-23 15:16:30",
     "timezone": "Asia/Seoul",
     "count": 97,
     "newCount": 0,
