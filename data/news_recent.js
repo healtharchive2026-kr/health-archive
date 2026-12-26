@@ -1,1 +1,1 @@
-var NEWS_RECENT_DATA = [{"title":"소비자 10명 중 6명 이상 선물용 건강기능식품 구매 경험","link":"http://www.foodnews.co.kr/news/articleView.html?idxno=121565","pubDate":"2026-12-24 09:57:34","sourceLabel":"식품저널"},{"title":"The most-read articles on NutraIngredients APAC in 2026","link":"https://www.nutraingredients.com/Article/2026/12/24/the-most-read-articles-on-nutraingredients-apac-in-2026/","pubDate":"2026-12-24 00:00:00","sourceLabel":"NutraIngredients"}];
+var NEWS_RECENT_DATA = [];
