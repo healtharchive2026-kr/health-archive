@@ -11892,7 +11892,7 @@
     "category": "기억력 개선",
     "efficacy": "기억력 개선에 도움을 줄 수 있음",
     "dailyIntake": "천마추출물로서 500 mg/일",
-    "report": null,
+    "report": "제2026-34호.pdf",
     "id": 850,
     "year": 2026,
     "approvalDate": "2026.10.1."
@@ -11990,7 +11990,7 @@
     "category": "체지방 감소",
     "efficacy": "체지방 감소에 도움을 줄 수 있음",
     "dailyIntake": "레몬버베나·히비스커스추출복합물로서 500 mg/일",
-    "report": null,
+    "report": "제2026-41호.pdf",
     "id": 858
   },
   {
@@ -12002,7 +12002,7 @@
     "category": "인지 개선",
     "efficacy": "노화로 인해 저하된 인지기능 개선에 도움을 줄 수 있음",
     "dailyIntake": "2’-O-푸코실락토오스로서 3 g/일",
-    "report": null,
+    "report": "제2026-40호.pdf",
     "id": 859
   },
   {
@@ -12014,7 +12014,7 @@
     "category": "호흡기 건강",
     "efficacy": "기관, 기관지 상태(기침ㆍ가래 등) 개선에 도움을 줄 수 있음",
     "dailyIntake": "어린배추출물로서 1,500 mg/일",
-    "report": null,
+    "report": "제2026-39호.pdf",
     "id": 860
   },
   {
@@ -12026,7 +12026,7 @@
     "category": "인지 개선",
     "efficacy": "노화로 인해 저하된 인지기능 개선에 도움을 줄 수 있음",
     "dailyIntake": "노루궁뎅이버섯추출분말로서 1,000 mg/일",
-    "report": null,
+    "report": "제2026-38호.pdf",
     "id": 861
   },
   {
@@ -12038,7 +12038,7 @@
     "category": "피부 건강",
     "efficacy": "피부보습에 도움을 줄 수 있음 - 자외선에 의한 피부손상으로부터 피부 건강 유지에 도움을 줄 수 있음",
     "dailyIntake": "병풀추출물로서 200 mg/일",
-    "report": null,
+    "report": "제2026-37호.pdf",
     "id": 862
   },
   {
@@ -12050,7 +12050,7 @@
     "category": "위 건강",
     "efficacy": "위 점막을 보호하여 위 건강에 도움을 줄 수 있음",
     "dailyIntake": "계피줄기껍질추출물로서 250 mg/일",
-    "report": null,
+    "report": "제2026-36호.pdf",
     "id": 863
   },
   {
@@ -12062,7 +12062,7 @@
     "category": "근력 개선",
     "efficacy": "노화로 인해 감소될 수 있는 근력 유지에 도움을 줄 수 있음 - 노화로 인해 감소될 수 있는 근기능 유지에 도움을 줄 수 있음",
     "dailyIntake": "왕느릅나무껍질추출분말(E50)로서 680 mg/일",
-    "report": null,
+    "report": "제2026-35호.pdf",
     "id": 864
   }
 ]
